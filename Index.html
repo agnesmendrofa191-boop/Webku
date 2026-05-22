@@ -1,0 +1,418 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TKJ SMK Negeri 3 Gunungsitoli</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            background:#0f0f0f;
+            color:white;
+        }
+
+        /* Navbar */
+        .navbar{
+            background:linear-gradient(to right, #000000, #8b0000, #00bfff);
+            padding:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        .navbar-brand{
+            font-size:28px;
+            font-weight:bold;
+            color:white !important;
+        }
+
+        .nav-link{
+            color:white !important;
+            margin-left:15px;
+            transition:0.3s;
+        }
+
+        .nav-link:hover{
+            color:#00bfff !important;
+        }
+
+        /* Hero Section */
+        .hero{
+            height:90vh;
+            background:
+            linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+
+        .hero h1{
+            font-size:60px;
+            font-weight:700;
+            color:#00bfff;
+            text-shadow:2px 2px 10px black;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-top:15px;
+            color:#f1f1f1;
+        }
+
+        .btn-custom{
+            background:#8b0000;
+            color:white;
+            border:none;
+            padding:12px 30px;
+            margin-top:20px;
+            border-radius:30px;
+            transition:0.3s;
+        }
+
+        .btn-custom:hover{
+            background:#00bfff;
+            transform:scale(1.05);
+        }
+
+        /* Card */
+        .section-title{
+            text-align:center;
+            margin-top:70px;
+            margin-bottom:40px;
+            color:#00bfff;
+            font-weight:bold;
+        }
+
+        .card{
+            background:#1b1b1b;
+            border:none;
+            border-radius:20px;
+            overflow:hidden;
+            transition:0.4s;
+            box-shadow:0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            height:220px;
+            object-fit:cover;
+        }
+
+        .card-title{
+            color:#00bfff;
+            font-weight:bold;
+        }
+
+        .card-text{
+            color:#dcdcdc;
+        }
+
+        /* About */
+        .about{
+            background:#151515;
+            padding:70px 20px;
+            margin-top:80px;
+        }
+
+        .about h2{
+            color:#ff2d2d;
+            font-weight:bold;
+        }
+
+        .about p{
+            color:#dddddd;
+            line-height:1.8;
+        }
+
+        /* Footer */
+        footer{
+            background:linear-gradient(to right, #000000, #8b0000, #00bfff);
+            padding:40px 20px;
+            margin-top:70px;
+            color:white;
+        }
+
+        footer h4{
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        footer p{
+            margin:5px 0;
+        }
+
+        .social a{
+            text-decoration:none;
+            color:white;
+            margin-right:15px;
+            font-size:20px;
+            transition:0.3s;
+        }
+
+        .social a:hover{
+            color:#000;
+        }
+
+        .copyright{
+            text-align:center;
+            margin-top:25px;
+            border-top:1px solid rgba(255,255,255,0.3);
+            padding-top:15px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                TKJ SMKN 3 Gunungsitoli
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Profil</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Jurusan</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Galeri</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Kontak</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+
+        <div>
+            <h1>Teknik Komputer dan Jaringan</h1>
+
+            <p>
+                SMK Negeri 3 Gunungsitoli <br>
+                Belajar Teknologi, Jaringan, dan Dunia Digital Modern
+            </p>
+
+            <button class="btn btn-custom">
+                Jelajahi Sekarang
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Card -->
+    <div class="container">
+
+        <h2 class="section-title">
+            Program Keahlian TKJ
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card">
+
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Networking
+                        </h5>
+
+                        <p class="card-text">
+                            Belajar instalasi jaringan komputer modern dan konfigurasi router.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Programming
+                        </h5>
+
+                        <p class="card-text">
+                            Membuat website modern menggunakan HTML, CSS, Bootstrap, dan JavaScript.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+
+                    <img src="https://images.unsplash.com/photo-1516321310764-8d15c7d1f09d?q=80&w=1200&auto=format&fit=crop">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Computer Service
+                        </h5>
+
+                        <p class="card-text">
+                            Mempelajari perakitan komputer dan troubleshooting perangkat.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- About -->
+    <section class="about">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+
+                    <h2>
+                        Tentang Website
+                    </h2>
+
+                    <p>
+                        Website ini dibuat untuk memperkenalkan jurusan Teknik Komputer dan Jaringan
+                        di SMK Negeri 3 Gunungsitoli. Tampilan modern dengan warna merah,
+                        hitam, dan biru langit memberikan kesan elegan dan profesional.
+                    </p>
+
+                </div>
+
+                <div class="col-md-6 text-center">
+
+                    <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?q=80&w=1200&auto=format&fit=crop"
+                    class="img-fluid rounded-4 shadow">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-4">
+
+                    <h4>TKJ SMKN 3 Gunungsitoli</h4>
+
+                    <p>
+                        Website pembelajaran teknologi dan jaringan modern.
+                    </p>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <h4>Developer</h4>
+
+                    <p>Agnes Omit Grif Mendrofa</p>
+
+                    <p>Frontend Web Designer</p>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <h4>Kontak</h4>
+
+                    <p>Email : tkj@smkn3.sch.id</p>
+
+                    <p>Telp : 0812-XXXX-XXXX</p>
+
+                    <div class="social mt-3">
+
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">YouTube</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+
+                © 2026 TKJ SMK Negeri 3 Gunungsitoli | Designed By Agnes Omit Grif Mendrofa
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+```

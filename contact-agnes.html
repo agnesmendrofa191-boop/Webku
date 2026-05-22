@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Agnes Omit Grif Mendrofa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="agnes.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center py-3">
+                <h3 class="mb-0 logo">AGNES MENDROFA</h3>
+                <div class="nav-right d-flex align-items-center">
+                    <nav class="d-none d-md-block">
+                        <a href="index.html">Home</a>
+                        <a href="about-agnes.html">About</a>
+                        <a href="portfolio-agnes.html">Portfolio</a>
+                        <a href="contact-agnes.html" class="active">Contact</a>
+                    </nav>
+                    <button class="theme-toggle ms-3" onclick="toggleTheme()">🌙</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="contact-page">
+        <div class="container">
+            <h2 class="section-title">Booking & Price List</h2>
+            <div class="gold-divider"></div>
+            <div class="row g-5">
+                <div class="col-lg-7">
+                    <div class="kartu">
+                        <h3 style="color: var(--text-dark); margin-bottom: 2rem;">Kirim Pertanyaan</h3>
+                        <form id="agnesForm">
+                            <div class="mb-4">
+                                <label class="form-label" style="font-weight: 600; color: var(--pink);">Nama Kamu</label>
+                                <input type="text" class="form-control" placeholder="Agnes Lovers" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label" style="font-weight: 600; color: var(--pink);">WhatsApp</label>
+                                <input type="text" class="form-control" placeholder="0812xxxx" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label" style="font-weight: 600; color: var(--pink);">Jenis Sesi</label>
+                                <select class="form-select" required>
+                                    <option value="">Pilih jenis foto...</option>
+                                    <option>Portrait / Personal Brand</option>
+                                    <option>Prewedding</option>
+                                    <option>Wedding Day</option>
+                                    <option>Family / Maternity</option>
+                                    <option>Produk / UMKM</option>
+                                    <option>Cultural Nias</option>
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label" style="font-weight: 600; color: var(--pink);">Tanggal & Lokasi</label>
+                                <input type="text" class="form-control" placeholder="Contoh: 20 Des 2026, Pantai Sorake">
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label" style="font-weight: 600; color: var(--pink);">Cerita Singkat</label>
+                                <textarea class="form-control" rows="4" placeholder="Ceritain konsep yang kamu mau beb..."></textarea>
+                            </div>
+                            <button type="submit" class="btn-gold" style="width: 100%;">Kirim ke Agnes 🩷</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="kartu mb-4">
+                        <h3 style="color: var(--text-dark); margin-bottom: 2rem;">Price List 2026</h3>
+                        <div class="mb-3">
+                            <h5 style="color: var(--pink);">📸 Portrait Session</h5>
+                            <p>Start from Rp 750k<br><small>1 jam, 20 foto edit, 1 outfit</small></p>
+                        </div>
+                        <div class="mb-3">
+                            <h5 style="color: var(--pink);">💍 Prewedding</h5>
+                            <p>Start from Rp 2,5jt<br><small>4 jam, 40 foto edit, 2 lokasi</small></p>
+                        </div>
+                        <div class="mb-3">
+                            <h5 style="color: var(--pink);">💒 Wedding Day</h5>
+                            <p>Start from Rp 5jt<br><small>8 jam, 200+ foto edit, album</small></p>
+                        </div>
+                        <div>
+                            <h5 style="color: var(--pink);">🏝️ Cultural Nias</h5>
+                            <p>Custom Quote<br><small>Diskon khusus buat lestarikan budaya</small></p>
+                        </div>
+                    </div>
+
+                    <div class="kartu">
+                        <h3 style="color: var(--text-dark); margin-bottom: 2rem;">Chat Langsung</h3>
+                        <p><i class="bi bi-whatsapp"></i> <strong>WhatsApp:</strong><br>0812-xxxx-xxxx</p>
+                        <p><i class="bi bi-instagram"></i> <strong>Instagram:</strong><br>@agnes.mendrofa</p>
+                        <p><i class="bi bi-envelope"></i> <strong>Email:</strong><br>agnes.photo@email.com</p>
+                        <p><i class="bi bi-geo-alt"></i> <strong>Base:</strong><br>Nias, Gunungsitoli<br><small>Available untuk luar kota</small></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5>AGNES O. G. MENDROFA</h5>
+                    <p>Photographer based in Nias. Menangkap cahaya, merangkai cerita.</p>
+                    <div class="mt-4">
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-whatsapp"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5>Booking Info</h5>
+                    <p><i class="bi bi-envelope-fill"></i> agnes.photo@email.com</p>
+                    <p><i class="bi bi-instagram"></i> @agnes.mendrofa</p>
+                    <p><i class="bi bi-geo-alt-fill"></i> Nias,Gunungsitoli</p>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5>Quick Links</h5>
+                    <a href="index.html">Home</a>
+                    <a href="about-agnes.html">About Agnes</a>
+                    <a href="portfolio-agnes.html">Portfolio</a>
+                    <a href="contact-agnes.html">Price List & Booking</a>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 Agnes Omit Grif Mendrofa. All Rights Reserved 📸</div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const currentTheme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        const btn = document.querySelector('.theme-toggle');
+        if (btn) btn.textContent = currentTheme === 'dark' ? '☀️' : '🌙';
+        function toggleTheme() {
+            const current = document.documentElement.getAttribute('data-theme');
+            const newTheme = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            const btn = document.querySelector('.theme-toggle');
+            btn.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+        }
+        document.getElementById('agnesForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Pertanyaan kamu udah kekirim beb! Agnes bakal chat balik secepatnya 🩷');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
